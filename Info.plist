@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key><string>BetweenNotes</string>
+    <key>CFBundleIdentifier</key><string>studio.jianxiang.local</string>
+    <key>CFBundleDisplayName</key><string>间响</string>
+    <key>CFBundleName</key><string>间响</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleVersion</key><string>10</string>
+    <key>CFBundleShortVersionString</key><string>1.7.0</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>LSUIElement</key><true/>
+    <key>NSPhotoLibraryUsageDescription</key><string>间响在本机识别授权相册里的场景类别，为一段纯音乐提供线索。照片不会上传。</string>
+    <key>NSCalendarsFullAccessUsageDescription</key><string>间响只读取授权日历里最近的事件类别，为一段纯音乐提供线索。不会修改日历或上传标题。</string>
+    <key>NSDocumentsFolderUsageDescription</key><string>间响读取近期文本和已导出的对话，在本机提炼音乐线索。</string>
+    <key>NSDesktopFolderUsageDescription</key><string>间响读取近期文本和已导出的对话，在本机提炼音乐线索。</string>
+    <key>NSDownloadsFolderUsageDescription</key><string>间响读取近期文本和已导出的对话，在本机提炼音乐线索。</string>
+</dict>
+</plist>

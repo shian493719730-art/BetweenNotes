@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/Info.plist
+!/LICENSE
+!/LICENSE-CueSpool
+!/README.md
+!/Sources/
+!/Sources/*.swift
+!/scripts/
+!/scripts/build.sh
